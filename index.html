@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psalms Search Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">🌙</button>
+
+    <div class="header-section">
+        <h1>📖 Psalms Search Engine</h1>
+        <p class="subtitle">Search through all 150 Psalms in World English Bible and King James versions</p>
+    </div>
+
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search by number (e.g. 23) or text (e.g. shepherd)...">
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Psalms</button>
+            <button class="filter-btn" data-filter="modern">Modern Only</button>
+            <button class="filter-btn" data-filter="kjv">KJV Only</button>
+        </div>
+
+        <div class="stats" id="stats"></div>
+
+        <div id="results"></div>
+    </div>
+
+    <script src="psalms_complete.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
